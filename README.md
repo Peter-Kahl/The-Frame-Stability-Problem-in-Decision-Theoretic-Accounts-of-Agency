@@ -1,0 +1,2 @@
+# The-Frame-Stability-Problem-in-Decision-Theoretic-Accounts-of-Agency
+Diagnosis of a structural presupposition in decision-theoretic, planning, and control-based accounts of agency: the assumption of a stable evaluative standpoint. It formulates the frame-stability problem and argues that agency arises as unified arbitration under continuity pressure, explaining why a rational chooser must persist across time.
